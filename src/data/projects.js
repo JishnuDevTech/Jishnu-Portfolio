@@ -10,6 +10,7 @@ export const projects = [
       "See attendance history in a calendar",
     ],
     stack: [],
+    liveUrl: "https://bunk-smart.netlify.app/",
     cover: "/assets/projects/bunk-smart/cover.png",
     screenshots: [
       "/assets/projects/bunk-smart/bunksmart-inter1.png",
