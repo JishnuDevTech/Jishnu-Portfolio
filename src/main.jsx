@@ -27,10 +27,10 @@ const navItems = [
 ];
 
 const skillGroups = [
-  { title: "Frontend", skills: ["HTML", "CSS", "JavaScript"] },
-  { title: "Frameworks", skills: ["React", "Tailwind CSS"] },
-  { title: "Data & services", skills: ["Firebase", "Databases"] },
-  { title: "Tools & practice", skills: ["Git", "GitHub", "Python", "UI/UX"] },
+  { title: "Platforms", skills: ["Android applications", "Web applications"] },
+  { title: "Languages", skills: ["Python", "JavaScript", "HTML", "CSS"] },
+  { title: "Tools & frameworks", skills: ["React", "Tailwind CSS", "Git", "GitHub"] },
+  { title: "Exploring", skills: ["AI/ML", "Firebase", "Databases", "UI/UX"] },
 ];
 
 function App() {
@@ -125,7 +125,7 @@ function App() {
             <div className="relative z-10">
               <p className="mb-6 flex items-center gap-3 text-sm font-medium text-white/65">
                 <span className="size-2 rounded-full bg-[#a7c7ad]" />
-                Computer Science student · Nanded, India
+                Computer Science student · Developer · Nanded, India
               </p>
               <h1 className="max-w-[820px] text-[clamp(4.2rem,9vw,8.6rem)] font-semibold leading-[0.86] tracking-[-0.07em]">
                 Jishnu
@@ -133,8 +133,8 @@ function App() {
                 <span className="text-[#d4a875]">Rahegaonkar.</span>
               </h1>
               <p className="mt-8 max-w-[580px] text-lg leading-8 text-white/70 md:text-xl">
-                I build web applications that solve everyday problems — with a focus on useful details,
-                clear interfaces, and software that feels considered.
+                I build across Android and web, work with Python, and explore AI/ML. I enjoy taking ideas
+                from first sketch to working software—and learning through the build, break, and debug cycle.
               </p>
               <div className="mt-8 flex flex-wrap items-center gap-3">
                 <a
@@ -181,8 +181,8 @@ function App() {
                 <span>documented projects</span>
               </div>
               <div className="hero-snapshot-row">
-                <strong>02</strong>
-                <span>live demos</span>
+                <strong>10+</strong>
+                <span>hackathons</span>
               </div>
               <div className="hero-snapshot-row">
                 <strong>01</strong>
@@ -283,10 +283,10 @@ function App() {
               </div>
               <div>
                 <p className="max-w-2xl text-lg leading-8 text-white/70">
-                  I’m drawn to everyday problems that software can make simpler. The projects here explore
-                  practical challenges that matter: tracking class attendance, building habits, and monitoring
-                  landslide risk to support earlier warnings for vulnerable communities.
-                  I try to keep the interface clear, the core action easy to find, and the details useful.
+                  I like taking an idea and seeing if I can make it useful. That means understanding the
+                  problem, choosing tools that fit—from Android and web development to Python and early
+                  AI/ML exploration—and iterating through testing and debugging. Across 10+ hackathons,
+                  I’ve kept coming back to that process: think, build, break, debug, repeat.
                 </p>
                 <div className="mt-10 grid gap-5 border-t border-white/15 pt-6 sm:grid-cols-3">
                   {[
@@ -318,7 +318,7 @@ function App() {
             </div>
             <div className="grid border-t border-black/10 sm:grid-cols-2 lg:grid-cols-4">
               {skillGroups.map((group, index) => {
-                const Icon = [Code2, Database, GitBranch, Layers3][index];
+                const Icon = [Layers3, Code2, GitBranch, Database][index];
                 return (
                   <div key={group.title} className="skill-group reveal border-b border-black/10 py-6 sm:px-5 lg:border-b-0 lg:border-r first:sm:pl-0 last:lg:border-r-0">
                     <Icon size={20} strokeWidth={1.6} className="mb-5 text-[#946b3e]" />
@@ -382,18 +382,19 @@ function App() {
               </h2>
               <div className="mt-7 max-w-2xl space-y-4 text-[#60605a]">
                 <p className="leading-7">
-                  I’m pursuing a Diploma in Computer Science and Engineering and learning through building
-                  complete projects—from shaping the interface to working with application data.
+                  I’m pursuing a Diploma in Computer Science and Engineering and building across Android,
+                  web, and Python. I’m also exploring AI/ML and enjoy experimenting with technology beyond
+                  a single platform or stack.
                 </p>
                 <p className="leading-7">
-                  I’m interested in software development opportunities where I can contribute, keep learning,
-                  and grow alongside a team.
+                  I’ve taken part in 10+ hackathons, where I’ve put ideas into practice under tight timelines.
+                  My favorite part is the full cycle: make something work, find what breaks, then improve it.
                 </p>
               </div>
               <div className="mt-8 grid gap-4 border-t border-black/10 pt-5 sm:grid-cols-2">
                 <div>
                   <span className="snapshot-label">Currently focused on</span>
-                  <p className="mt-2 text-sm font-medium">Frontend development & practical apps</p>
+                  <p className="mt-2 text-sm font-medium">Android, web & AI/ML exploration</p>
                 </div>
                 <div>
                   <span className="snapshot-label">Based in</span>

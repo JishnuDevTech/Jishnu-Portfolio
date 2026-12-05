@@ -1,6 +1,6 @@
 # Jishnu Rahegaonkar Portfolio
 
-A responsive React portfolio for selected web projects, credentials, and professional information.
+A responsive portfolio for Android and web projects, credentials, and professional information.
 
 ## Development
 
